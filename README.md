@@ -94,4 +94,4 @@ Issues and pull requests are welcome. If you run into a bug or have a feature re
 
 ## License
 
-GPL v3
+GPL v3 - See [LICENSE](LICENSE) for details.
