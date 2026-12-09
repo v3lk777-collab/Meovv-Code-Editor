@@ -2,7 +2,7 @@
 
 A minimal, Vim-native code editor built with Tauri, React, and Monaco.
 
-![License](https://img.shields.io/badge/license-MIT-violet)
+![License](https://img.shields.io/badge/license-GPLv3-violet)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-black)
 ![Built with Tauri](https://img.shields.io/badge/built%20with-Tauri-24C8DB)
 ![Editor](https://img.shields.io/badge/editor-Monaco-blue)
